@@ -3,3 +3,5 @@ node_modules/
 .dev.vars
 .local-db.sqlite*
 .server-info.json
+
+graphify-out/
